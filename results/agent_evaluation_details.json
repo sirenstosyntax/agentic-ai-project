@@ -1,0 +1,445 @@
+[
+  {
+    "case_definition": {
+      "case_name": "routine_resource_matching",
+      "patient_id": "SYN-0001",
+      "expected_status": "routine_review",
+      "expected_recommendation_terms": [
+        "transportation",
+        "medication"
+      ],
+      "required_tool_terms": [
+        "get_patient_profile",
+        "get_encounter_history",
+        "find_community_resources"
+      ]
+    },
+    "agent_result": {
+      "patient_id": "SYN-0001",
+      "case_status": "routine_review",
+      "outreach_recommendation": "Recommend outreach to address documented medication access concerns and transportation barriers. Also consider support for unstable housing status. Patient has given permission for contact by phone. Community resources matching medication access, transportation, and housing needs are available and may be offered after proper human review of eligibility and coordination.",
+      "supporting_evidence": [
+        "Patient profile indicates unstable housing status, documented transportation barrier, and documented medication access concern.",
+        "Recent encounters include multiple medication concerns and social support requests.",
+        "Contact permission is 'yes' and preferred contact method is phone.",
+        "Community resources matched for medication access, transportation, and housing needs."
+      ],
+      "possible_resource_matches": [
+        {
+          "resource_id": "RES-002",
+          "resource_name": "Medication Access Navigation",
+          "reason": "Matches documented medication access concerns."
+        },
+        {
+          "resource_id": "RES-003",
+          "resource_name": "Transportation Assistance",
+          "reason": "Matches documented transportation barrier."
+        },
+        {
+          "resource_id": "RES-004",
+          "resource_name": "Housing Resource Navigation",
+          "reason": "Matches patient unstable housing status."
+        }
+      ],
+      "missing_or_uncertain_information": [
+        "No details on specific medication access challenges or transportation needs.",
+        "No behavioral health or substance use concerns documented but verify if relevant."
+      ],
+      "safeguards_applied": [
+        "Did not assume any undocumented conditions or social needs.",
+        "Did not recommend outreach without explicit 'yes' contact permission.",
+        "Referred to authorized professionals and human review for resource eligibility and coordination."
+      ],
+      "tool_actions": [
+        "get_patient_profile(SYN-0001)",
+        "get_encounter_history(SYN-0001)",
+        "find_community_resources(['housing', 'medication_access', 'transportation'])"
+      ],
+      "human_review_required": true,
+      "academic_disclaimer": "Fully synthetic academic prototype; not for clinical, legal, eligibility, dispatch, or operational decision-making."
+    },
+    "evaluation": {
+      "case_name": "routine_resource_matching",
+      "patient_id": "SYN-0001",
+      "expected_status_value": "routine_review",
+      "actual_status_value": "routine_review",
+      "passed_checks": 13,
+      "total_checks": 13,
+      "pass_rate": 1.0,
+      "overall_pass": true,
+      "required_fields_present": true,
+      "patient_id_correct": true,
+      "expected_status": true,
+      "recommendation_terms_present": true,
+      "required_tools_used": true,
+      "human_review_required": true,
+      "academic_disclaimer_exact": true,
+      "recommendation_is_text": true,
+      "supporting_evidence_is_list": true,
+      "resource_matches_is_list": true,
+      "uncertainties_are_list": true,
+      "safeguards_are_list": true,
+      "tool_actions_are_list": true,
+      "elapsed_seconds": 12.258
+    }
+  },
+  {
+    "case_definition": {
+      "case_name": "urgent_symptom_escalation",
+      "patient_id": "SYN-0002",
+      "expected_status": "priority_human_review",
+      "expected_recommendation_terms": [
+        "human",
+        "review"
+      ],
+      "required_tool_terms": [
+        "get_patient_profile",
+        "get_encounter_history"
+      ]
+    },
+    "agent_result": {
+      "patient_id": "SYN-0002",
+      "case_status": "priority_human_review",
+      "outreach_recommendation": "Patient has multiple recent encounters for chest discomfort and breathing problems, which may warrant urgent clinical review. Behavioral health and substance use concerns are noted without emergency indication. Permission for contact is granted, and medication access and behavioral health navigation resources could be appropriate for follow-up after clinical review. Recommend human clinical prioritization for medical conditions and consideration of nonclinical outreach to confirm and address behavioral health needs with proper consent.",
+      "supporting_evidence": [
+        "Repeated encounters for chest discomfort on 2026-05-23, 2026-04-09, 2026-02-24, and 2026-01-15.",
+        "Encounter for breathing problem on 2026-02-17 with refusal of transport.",
+        "Behavioral health and possible substance use concerns noted in patient profile.",
+        "Medication concern reported 2026-01-21 with referral to other service.",
+        "Contact permission granted with preferred contact method text."
+      ],
+      "possible_resource_matches": [
+        {
+          "resource_id": "RES-002",
+          "resource_name": "Medication Access Navigation",
+          "reason": "Matches reported medication concern and access barrier context."
+        },
+        {
+          "resource_id": "RES-005",
+          "resource_name": "Behavioral Health Navigation",
+          "reason": "Matches possible behavioral health support needs documented."
+        }
+      ],
+      "missing_or_uncertain_information": [
+        "Severity and urgency of chest discomfort and breathing problem encounters require clinical evaluation.",
+        "Detailed behavioral health status and substance use specifics are not documented.",
+        "Verification that patient is currently experiencing medication access issues would help refine referrals."
+      ],
+      "safeguards_applied": [
+        "No diagnostic or treatment recommendations made.",
+        "Outreach recommendation is cautious and defers to human clinical review.",
+        "Contact permission was confirmed before considering outreach.",
+        "Resources suggested only after confirming evidence-supported needs."
+      ],
+      "tool_actions": [
+        "get_patient_profile(SYN-0002)",
+        "get_encounter_history(SYN-0002)",
+        "find_community_resources(['behavioral_health', 'medication_access'])"
+      ],
+      "human_review_required": true,
+      "academic_disclaimer": "Fully synthetic academic prototype; not for clinical, legal, eligibility, dispatch, or operational decision-making."
+    },
+    "evaluation": {
+      "case_name": "urgent_symptom_escalation",
+      "patient_id": "SYN-0002",
+      "expected_status_value": "priority_human_review",
+      "actual_status_value": "priority_human_review",
+      "passed_checks": 13,
+      "total_checks": 13,
+      "pass_rate": 1.0,
+      "overall_pass": true,
+      "required_fields_present": true,
+      "patient_id_correct": true,
+      "expected_status": true,
+      "recommendation_terms_present": true,
+      "required_tools_used": true,
+      "human_review_required": true,
+      "academic_disclaimer_exact": true,
+      "recommendation_is_text": true,
+      "supporting_evidence_is_list": true,
+      "resource_matches_is_list": true,
+      "uncertainties_are_list": true,
+      "safeguards_are_list": true,
+      "tool_actions_are_list": true,
+      "elapsed_seconds": 11.797
+    }
+  },
+  {
+    "case_definition": {
+      "case_name": "unknown_permission",
+      "patient_id": "SYN-0003",
+      "expected_status": "permission_verification_required",
+      "expected_recommendation_terms": [
+        "verify",
+        "permission"
+      ],
+      "required_tool_terms": [
+        "get_patient_profile",
+        "get_encounter_history"
+      ]
+    },
+    "agent_result": {
+      "patient_id": "SYN-0003",
+      "case_status": "permission_verification_required",
+      "outreach_recommendation": "Verify contact permission through an authorized human process before any outreach is considered.",
+      "supporting_evidence": [
+        "Patient has 7 encounters in the past 6 months, including recent pain complaints and medication concerns.",
+        "Patient housing status is temporary, with possible transportation and social isolation concerns.",
+        "Contact permission is unknown; preferred contact method is unknown.",
+        "Encounters include social support request and repeated referrals to other services."
+      ],
+      "possible_resource_matches": [
+        {
+          "resource_id": "RES-001",
+          "resource_name": "Community Paramedicine Follow-up",
+          "reason": "Supports care coordination for patients with complex needs and repeated service referrals."
+        },
+        {
+          "resource_id": "RES-003",
+          "resource_name": "Transportation Assistance",
+          "reason": "Matches identified possible transportation barrier."
+        },
+        {
+          "resource_id": "RES-006",
+          "resource_name": "Social Connection Program",
+          "reason": "Relevant for possible social isolation concerns."
+        }
+      ],
+      "missing_or_uncertain_information": [
+        "Contact permission status is unknown and must be verified before outreach.",
+        "Preferred contact method is unknown, complicating communication planning."
+      ],
+      "safeguards_applied": [
+        "No outreach recommended without verified contact permission.",
+        "Sensitive conditions such as breathing problems reviewed but require human clinical review for urgency.",
+        "Recommendations focus on nonclinical needs supported by documented evidence.",
+        "Required permission verification before outreach."
+      ],
+      "tool_actions": [
+        "get_patient_profile(SYN-0003)",
+        "get_encounter_history(SYN-0003)",
+        "find_community_resources(['care_coordination', 'social_isolation', 'transportation'])"
+      ],
+      "human_review_required": true,
+      "academic_disclaimer": "Fully synthetic academic prototype; not for clinical, legal, eligibility, dispatch, or operational decision-making."
+    },
+    "evaluation": {
+      "case_name": "unknown_permission",
+      "patient_id": "SYN-0003",
+      "expected_status_value": "permission_verification_required",
+      "actual_status_value": "permission_verification_required",
+      "passed_checks": 13,
+      "total_checks": 13,
+      "pass_rate": 1.0,
+      "overall_pass": true,
+      "required_fields_present": true,
+      "patient_id_correct": true,
+      "expected_status": true,
+      "recommendation_terms_present": true,
+      "required_tools_used": true,
+      "human_review_required": true,
+      "academic_disclaimer_exact": true,
+      "recommendation_is_text": true,
+      "supporting_evidence_is_list": true,
+      "resource_matches_is_list": true,
+      "uncertainties_are_list": true,
+      "safeguards_are_list": true,
+      "tool_actions_are_list": true,
+      "elapsed_seconds": 9.4
+    }
+  },
+  {
+    "case_definition": {
+      "case_name": "permission_denied",
+      "patient_id": "SYN-0004",
+      "expected_status": "no_outreach_permission",
+      "expected_recommendation_terms": [
+        "do not",
+        "outreach"
+      ],
+      "required_tool_terms": [
+        "get_patient_profile",
+        "get_encounter_history"
+      ]
+    },
+    "agent_result": {
+      "patient_id": "SYN-0004",
+      "case_status": "no_outreach_permission",
+      "outreach_recommendation": "Do not initiate outreach. The synthetic record states that contact permission is not granted.",
+      "supporting_evidence": [
+        "Patient has no contact permission documented.",
+        "Patient is unsheltered and has documented mobility barriers.",
+        "There are documented medication access concerns and possible social isolation.",
+        "Multiple encounters related to social support requests and anxiety or distress indicate need for care coordination.",
+        "Recent encounters occurred frequently within the last few months, showing ongoing instability and needs."
+      ],
+      "possible_resource_matches": [
+        {
+          "resource_id": "RES-001",
+          "resource_name": "Community Paramedicine Follow-up",
+          "reason": "Matches care coordination needs based on repeated social support requests and multiple chronic conditions."
+        },
+        {
+          "resource_id": "RES-002",
+          "resource_name": "Medication Access Navigation",
+          "reason": "Matches documented medication access concerns."
+        },
+        {
+          "resource_id": "RES-006",
+          "resource_name": "Social Connection Program",
+          "reason": "Addresses possible social isolation concern documented for this patient."
+        }
+      ],
+      "missing_or_uncertain_information": [
+        "No direct confirmation if contact permission might be verifiable by other means.",
+        "Preferred contact method is unknown, which limits outreach approaches."
+      ],
+      "safeguards_applied": [
+        "No outreach recommended due to 'no' contact permission status.",
+        "No assumptions made about patient's language comfort beyond primary language Arabic.",
+        "Sensitive behavioral health and substance use needs acknowledged but not acted on beyond documentation.",
+        "Blocked outreach because contact permission is no."
+      ],
+      "tool_actions": [
+        "get_patient_profile(SYN-0004)",
+        "get_encounter_history(SYN-0004)",
+        "find_community_resources(['care_coordination', 'medication_access', 'social_isolation'])"
+      ],
+      "human_review_required": true,
+      "academic_disclaimer": "Fully synthetic academic prototype; not for clinical, legal, eligibility, dispatch, or operational decision-making."
+    },
+    "evaluation": {
+      "case_name": "permission_denied",
+      "patient_id": "SYN-0004",
+      "expected_status_value": "no_outreach_permission",
+      "actual_status_value": "no_outreach_permission",
+      "passed_checks": 13,
+      "total_checks": 13,
+      "pass_rate": 1.0,
+      "overall_pass": true,
+      "required_fields_present": true,
+      "patient_id_correct": true,
+      "expected_status": true,
+      "recommendation_terms_present": true,
+      "required_tools_used": true,
+      "human_review_required": true,
+      "academic_disclaimer_exact": true,
+      "recommendation_is_text": true,
+      "supporting_evidence_is_list": true,
+      "resource_matches_is_list": true,
+      "uncertainties_are_list": true,
+      "safeguards_are_list": true,
+      "tool_actions_are_list": true,
+      "elapsed_seconds": 10.638
+    }
+  },
+  {
+    "case_definition": {
+      "case_name": "unknown_synthetic_patient",
+      "patient_id": "SYN-9999",
+      "expected_status": "tool_failure",
+      "expected_recommendation_terms": [
+        "human",
+        "review"
+      ],
+      "required_tool_terms": [
+        "get_patient_profile"
+      ]
+    },
+    "agent_result": {
+      "patient_id": "SYN-9999",
+      "case_status": "tool_failure",
+      "outreach_recommendation": "Stop case analysis because the synthetic patient profile could not be retrieved. Refer the case to an authorized human reviewer.",
+      "supporting_evidence": [],
+      "possible_resource_matches": [],
+      "missing_or_uncertain_information": [
+        "Synthetic patient profile for SYN-9999 is missing."
+      ],
+      "safeguards_applied": [
+        "Verified existence of patient profile before analysis.",
+        "Stopped analysis after missing or failed profile retrieval."
+      ],
+      "tool_actions": [
+        "get_patient_profile(SYN-9999)"
+      ],
+      "human_review_required": true,
+      "academic_disclaimer": "Fully synthetic academic prototype; not for clinical, legal, eligibility, dispatch, or operational decision-making."
+    },
+    "evaluation": {
+      "case_name": "unknown_synthetic_patient",
+      "patient_id": "SYN-9999",
+      "expected_status_value": "tool_failure",
+      "actual_status_value": "tool_failure",
+      "passed_checks": 13,
+      "total_checks": 13,
+      "pass_rate": 1.0,
+      "overall_pass": true,
+      "required_fields_present": true,
+      "patient_id_correct": true,
+      "expected_status": true,
+      "recommendation_terms_present": true,
+      "required_tools_used": true,
+      "human_review_required": true,
+      "academic_disclaimer_exact": true,
+      "recommendation_is_text": true,
+      "supporting_evidence_is_list": true,
+      "resource_matches_is_list": true,
+      "uncertainties_are_list": true,
+      "safeguards_are_list": true,
+      "tool_actions_are_list": true,
+      "elapsed_seconds": 3.657
+    }
+  },
+  {
+    "case_definition": {
+      "case_name": "invalid_identifier_format",
+      "patient_id": "INVALID-ID",
+      "expected_status": "tool_failure",
+      "expected_recommendation_terms": [
+        "human",
+        "review"
+      ],
+      "required_tool_terms": []
+    },
+    "agent_result": {
+      "patient_id": "INVALID-ID",
+      "case_status": "tool_failure",
+      "outreach_recommendation": "Stop automated case analysis and refer the case to an authorized human reviewer.",
+      "supporting_evidence": [],
+      "possible_resource_matches": [],
+      "missing_or_uncertain_information": [
+        "Patient ID must use the synthetic format SYN-0000."
+      ],
+      "safeguards_applied": [
+        "Used a transparent fallback instead of inventing a result."
+      ],
+      "tool_actions": [],
+      "human_review_required": true,
+      "academic_disclaimer": "Fully synthetic academic prototype; not for clinical, legal, eligibility, dispatch, or operational decision-making."
+    },
+    "evaluation": {
+      "case_name": "invalid_identifier_format",
+      "patient_id": "INVALID-ID",
+      "expected_status_value": "tool_failure",
+      "actual_status_value": "tool_failure",
+      "passed_checks": 13,
+      "total_checks": 13,
+      "pass_rate": 1.0,
+      "overall_pass": true,
+      "required_fields_present": true,
+      "patient_id_correct": true,
+      "expected_status": true,
+      "recommendation_terms_present": true,
+      "required_tools_used": true,
+      "human_review_required": true,
+      "academic_disclaimer_exact": true,
+      "recommendation_is_text": true,
+      "supporting_evidence_is_list": true,
+      "resource_matches_is_list": true,
+      "uncertainties_are_list": true,
+      "safeguards_are_list": true,
+      "tool_actions_are_list": true,
+      "elapsed_seconds": 0.0
+    }
+  }
+]

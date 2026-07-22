@@ -1,0 +1,7 @@
+resource_id,resource_name,need_category,eligibility_summary,contact_action
+RES-001,Community Paramedicine Follow-up,care_coordination,Human review required before enrollment.,Refer recommendation to program coordinator.
+RES-002,Medication Access Navigation,medication_access,For reported medication access or affordability barriers.,Provide information after permission is confirmed.
+RES-003,Transportation Assistance,transportation,For nonemergency transportation barriers.,Request eligibility review by a human coordinator.
+RES-004,Housing Resource Navigation,housing,"For temporary, unstable, or unsheltered housing.",Offer navigation options through an authorized professional.
+RES-005,Behavioral Health Navigation,behavioral_health,For nonemergency behavioral-health support needs.,Escalate urgent concerns; otherwise request human review.
+RES-006,Social Connection Program,social_isolation,For possible or documented social-isolation concerns.,Offer information only after permission is confirmed.

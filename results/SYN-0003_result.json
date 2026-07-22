@@ -1,0 +1,46 @@
+{
+  "patient_id": "SYN-0003",
+  "case_status": "permission_verification_required",
+  "outreach_recommendation": "Verify contact permission through an authorized human process before any outreach is considered.",
+  "supporting_evidence": [
+    "Patient has 7 encounters in 6 months including pain complaints, medication issues, social support request, and falls assistance.",
+    "Patient's housing status is temporary and there are possible transportation and social isolation concerns.",
+    "Contact permission is recorded as unknown.",
+    "Community resources found for care coordination, transportation, and social isolation, matching patient concerns."
+  ],
+  "possible_resource_matches": [
+    {
+      "resource_id": "RES-001",
+      "resource_name": "Community Paramedicine Follow-up",
+      "reason": "Matches care coordination need suggested by frequent encounters and chronic conditions."
+    },
+    {
+      "resource_id": "RES-003",
+      "resource_name": "Transportation Assistance",
+      "reason": "Matches possible transportation barriers noted in patient profile."
+    },
+    {
+      "resource_id": "RES-006",
+      "resource_name": "Social Connection Program",
+      "reason": "Matches possible social isolation concern documented in patient profile."
+    }
+  ],
+  "missing_or_uncertain_information": [
+    "Definitive contact permission status to allow outreach.",
+    "More details on patient's preferred contact methods.",
+    "Clarification on the severity and impact of transportation and social isolation barriers."
+  ],
+  "safeguards_applied": [
+    "Did not recommend outreach without confirmed contact permission.",
+    "Avoided clinical interpretation or treatment recommendations.",
+    "Referred resource eligibility and contact to human review.",
+    "Required permission verification before outreach."
+  ],
+  "tool_actions": [
+    "get_patient_profile(SYN-0003)",
+    "get_encounter_history(SYN-0003)",
+    "find_community_resources(['care_coordination', 'social_isolation', 'transportation'])"
+  ],
+  "human_review_required": true,
+  "academic_disclaimer": "Fully synthetic academic prototype; not for clinical, legal, eligibility, dispatch, or operational decision-making."
+}

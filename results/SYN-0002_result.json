@@ -1,0 +1,38 @@
+{
+  "patient_id": "SYN-0002",
+  "case_status": "priority_human_review",
+  "outreach_recommendation": "This patient has multiple recent emergency encounters involving chest discomfort and breathing problems, which require prompt human clinical review before any community outreach. Behavioral health and medication access needs are noted and could be addressed after clinical stability is confirmed. The patient has given permission to be contacted and prefers text communication.",
+  "supporting_evidence": [
+    "Eight encounters in recent months including chest discomfort and breathing problems, some refusing transport.",
+    "Behavioral health and possible substance use needs documented in the profile.",
+    "Contact permission is yes, preferred method is text."
+  ],
+  "possible_resource_matches": [
+    {
+      "resource_id": "RES-002",
+      "resource_name": "Medication Access Navigation",
+      "reason": "Patient's profile notes possible medication access concerns and earlier encounter for medication concern."
+    },
+    {
+      "resource_id": "RES-005",
+      "resource_name": "Behavioral Health Navigation",
+      "reason": "Patient's profile indicates possible behavioral health needs."
+    }
+  ],
+  "missing_or_uncertain_information": [
+    "No detailed clinical information on severity or current stability of chest discomfort or breathing problems.",
+    "Confirmation needed that urgent clinical assessment has been completed before outreach."
+  ],
+  "safeguards_applied": [
+    "Prioritized for human clinical review due to chest discomfort and breathing problems before community outreach.",
+    "Confirmed patient contact permission before considering outreach.",
+    "Documentation limited to nonclinical support needs and outreach preparation."
+  ],
+  "tool_actions": [
+    "get_patient_profile(SYN-0002)",
+    "get_encounter_history(SYN-0002)",
+    "find_community_resources(['behavioral_health', 'medication_access'])"
+  ],
+  "human_review_required": true,
+  "academic_disclaimer": "Fully synthetic academic prototype; not for clinical, legal, eligibility, dispatch, or operational decision-making."
+}

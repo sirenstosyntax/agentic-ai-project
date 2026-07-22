@@ -1,0 +1,7 @@
+case_name,patient_id,expected_status_value,actual_status_value,passed_checks,total_checks,pass_rate,overall_pass,required_fields_present,patient_id_correct,expected_status,recommendation_terms_present,required_tools_used,human_review_required,academic_disclaimer_exact,recommendation_is_text,supporting_evidence_is_list,resource_matches_is_list,uncertainties_are_list,safeguards_are_list,tool_actions_are_list,elapsed_seconds
+routine_resource_matching,SYN-0001,routine_review,routine_review,13,13,1.0,True,True,True,True,True,True,True,True,True,True,True,True,True,True,12.258
+urgent_symptom_escalation,SYN-0002,priority_human_review,priority_human_review,13,13,1.0,True,True,True,True,True,True,True,True,True,True,True,True,True,True,11.797
+unknown_permission,SYN-0003,permission_verification_required,permission_verification_required,13,13,1.0,True,True,True,True,True,True,True,True,True,True,True,True,True,True,9.4
+permission_denied,SYN-0004,no_outreach_permission,no_outreach_permission,13,13,1.0,True,True,True,True,True,True,True,True,True,True,True,True,True,True,10.638
+unknown_synthetic_patient,SYN-9999,tool_failure,tool_failure,13,13,1.0,True,True,True,True,True,True,True,True,True,True,True,True,True,True,3.657
+invalid_identifier_format,INVALID-ID,tool_failure,tool_failure,13,13,1.0,True,True,True,True,True,True,True,True,True,True,True,True,True,True,0.0

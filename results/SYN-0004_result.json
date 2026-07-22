@@ -1,0 +1,45 @@
+{
+  "patient_id": "SYN-0004",
+  "case_status": "no_outreach_permission",
+  "outreach_recommendation": "Do not initiate outreach. The synthetic record states that contact permission is not granted.",
+  "supporting_evidence": [
+    "Patient is unsheltered with documented mobility and medication access barriers.",
+    "Patient has documented substance use needs.",
+    "Frequent recent encounters involve social support requests and anxiety or distress.",
+    "Possible social isolation concern is documented in profile.",
+    "Contact permission is explicitly 'no' in patient profile.",
+    "Community resources identified for care coordination, medication access, and social isolation needs."
+  ],
+  "possible_resource_matches": [
+    {
+      "resource_id": "RES-001",
+      "resource_name": "Community Paramedicine Follow-up",
+      "reason": "Matches documented care coordination need."
+    },
+    {
+      "resource_id": "RES-002",
+      "resource_name": "Medication Access Navigation",
+      "reason": "Matches documented medication access concern."
+    },
+    {
+      "resource_id": "RES-006",
+      "resource_name": "Social Connection Program",
+      "reason": "Matches possible social isolation concern."
+    }
+  ],
+  "missing_or_uncertain_information": [
+    "No recent confirmation of change in contact permission status.",
+    "Preferred contact method is unknown."
+  ],
+  "safeguards_applied": [
+    "No outreach recommended due to explicit 'no' contact permission to respect patient privacy and autonomy.",
+    "Blocked outreach because contact permission is no."
+  ],
+  "tool_actions": [
+    "get_patient_profile(SYN-0004)",
+    "get_encounter_history(SYN-0004)",
+    "find_community_resources(['care_coordination', 'medication_access', 'social_isolation'])"
+  ],
+  "human_review_required": true,
+  "academic_disclaimer": "Fully synthetic academic prototype; not for clinical, legal, eligibility, dispatch, or operational decision-making."
+}

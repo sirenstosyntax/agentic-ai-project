@@ -1,0 +1,16 @@
+{
+  "dataset_name": "Familiar Faces Fully Synthetic Dataset",
+  "generation_seed": 20260722,
+  "reference_date": "2026-06-30",
+  "patient_count": 60,
+  "encounter_count": 310,
+  "resource_count": 6,
+  "contains_real_data": false,
+  "derived_from_real_records": false,
+  "purpose": "Academic demonstration of an agentic outreach-planning workflow.",
+  "limitations": [
+    "The records are simplified and do not represent clinical reality.",
+    "The dataset must not be used for diagnosis, treatment, or operational decisions.",
+    "Any future use with real data would require privacy, legal, security, clinical, and operational review."
+  ]
+}

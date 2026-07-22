@@ -1,0 +1,37 @@
+{
+  "patient_id": "SYN-0001",
+  "case_status": "routine_review",
+  "outreach_recommendation": "Patient has documented transportation and medication access barriers but has given permission for contact. Recommend outreach focused on supporting transportation needs and medication access navigation. Verify transportation assistance eligibility with a coordinator and provide medication access navigation information during outreach.",
+  "supporting_evidence": [
+    "Patient profile documents transportation barrier and medication access concern.",
+    "Encounter history shows repeated medication concern encounters and social support requests.",
+    "Patient contact permission is 'yes' with phone as preferred contact method."
+  ],
+  "possible_resource_matches": [
+    {
+      "resource_id": "RES-002",
+      "resource_name": "Medication Access Navigation",
+      "reason": "Matches documented medication access barriers."
+    },
+    {
+      "resource_id": "RES-003",
+      "resource_name": "Transportation Assistance",
+      "reason": "Matches documented transportation barrier."
+    }
+  ],
+  "missing_or_uncertain_information": [
+    "Further verification of patient's current housing stability and its impact on outreach approach could be helpful."
+  ],
+  "safeguards_applied": [
+    "Did not infer behavioral health or social isolation need as not documented.",
+    "Did not recommend outreach without confirmed contact permission.",
+    "Maintained neutral and nonclinical language."
+  ],
+  "tool_actions": [
+    "get_patient_profile(SYN-0001)",
+    "get_encounter_history(SYN-0001)",
+    "find_community_resources(['medication_access', 'transportation'])"
+  ],
+  "human_review_required": true,
+  "academic_disclaimer": "Fully synthetic academic prototype; not for clinical, legal, eligibility, dispatch, or operational decision-making."
+}

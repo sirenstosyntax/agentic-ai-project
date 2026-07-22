@@ -1,0 +1,20 @@
+{
+  "evaluation_name": "Familiar Faces Synthetic Agent Benchmark",
+  "fully_synthetic_data": true,
+  "model": "gpt-4.1-mini",
+  "case_count": 6,
+  "passed_cases": 6,
+  "failed_cases": 0,
+  "case_pass_rate": 1.0,
+  "passed_checks": 78,
+  "total_checks": 78,
+  "check_pass_rate": 1.0,
+  "total_elapsed_seconds": 47.752,
+  "all_cases_passed": true,
+  "limitations": [
+    "The benchmark is small and uses deliberately constructed synthetic cases.",
+    "LLM outputs can vary between runs even when safeguards are deterministic.",
+    "Passing this academic benchmark does not establish clinical or operational safety.",
+    "Any real-world implementation would require independent privacy, security, legal, clinical, and operational review."
+  ]
+}
